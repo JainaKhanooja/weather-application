@@ -1,0 +1,79 @@
+
+:root {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #ffffff;
+  background: #101b35;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary: #5b8cff;
+  --secondary: #8bb5ff;
+  --background: #101b35;
+  --card-bg: rgba(255, 255, 255, 0.10);
+  --text: #ffffff;
+  --muted: #c4d0e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #101b35, #172d50, #254b70);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text);
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+::selection {
+  background: #5b8cff;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101b35;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5b8cff;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  body {
+    min-width: 320px;
+  }
+}
